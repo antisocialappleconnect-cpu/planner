@@ -1,0 +1,6 @@
+/* Correct */
+.progress-fix {
+  transform: translateX(-100%);
+}
+
+
